@@ -1,0 +1,36 @@
+# Vivado project files to ignore
+*.jou
+*.log
+*.str
+*.html
+*.xml
+*.rpt
+*.pb
+*.dcp
+*.cache/
+*.runs/
+*.Xil/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.tmp
+*.dmp
+*.backup/
+*.data/
+*.ini
+*.db
+*.cfg
+
+# Transient files
+*.wdb
+*.bin
+*.bit
+*.mmi
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Python cache (if any automation scripts use Python)
+__pycache__/
+*.pyc
